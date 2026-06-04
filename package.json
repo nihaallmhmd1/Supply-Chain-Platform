@@ -1,0 +1,12 @@
+{
+  "name": "global-supply-chain-shock-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Streamlit app for supply chain shock simulation",
+  "main": "app.py",
+  "scripts": {
+    "dev": "py -m pip install -r requirements.txt && py -m streamlit run app.py",
+    "start": "py -m streamlit run app.py"
+  },
+  "author": "",
+  "license": "ISC"
+}
